@@ -1,0 +1,112 @@
+<resources>
+    <string name="app_name">ScreenCast</string>
+    <string name="brand_subtitle">TRANSMISIÓN Y CONTROL EN RED LOCAL</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Inicio</string>
+    <string name="nav_remote">Control</string>
+    <string name="nav_settings">Ajustes</string>
+
+    <!-- Modes -->
+    <string name="mode_sender">Transmitir</string>
+    <string name="mode_receiver">Receptor TV</string>
+
+    <!-- Connection states -->
+    <string name="status_disconnected">Desconectado</string>
+    <string name="status_searching">Buscando dispositivos...</string>
+    <string name="status_connecting">Conectando...</string>
+    <string name="status_connected">Conectado</string>
+    <string name="status_reconnecting">Reconectando...</string>
+    <string name="status_hosting">Esperando conexión</string>
+    <string name="status_error">Error de conexión</string>
+
+    <!-- Actions -->
+    <string name="action_scan_qr">Escanear QR</string>
+    <string name="action_manual_ip">IP manual</string>
+    <string name="action_refresh">Actualizar</string>
+    <string name="action_open_remote">Abrir control</string>
+    <string name="action_disconnect">Desconectar</string>
+    <string name="action_reconnect">Simular caída</string>
+    <string name="action_connect">Conectar</string>
+    <string name="action_cancel">Cancelar</string>
+    <string name="action_send">Enviar</string>
+    <string name="action_clear_log">Limpiar</string>
+    <string name="action_cast_settings">Ajustes de Cast del sistema</string>
+
+    <!-- Home & Receiver -->
+    <string name="section_nearby_devices">Dispositivos cercanos</string>
+    <string name="section_demo_devices">Vista previa (sin dispositivos LAN detectados)</string>
+    <string name="scanning_nsd">Escaneando red local con NSD...</string>
+    <string name="receiver_title">Listo para recibir y controlar</string>
+    <string name="receiver_subtitle">Escanea este código QR desde tu celular o PC para emparejar y habilitar el control remoto.</string>
+    <string name="receiver_device_name">DISPOSITIVO</string>
+    <string name="receiver_address">DIRECCIÓN LAN</string>
+    <string name="receiver_client_connected">Dispositivo enlazado</string>
+    <string name="receiver_open_remote_hint">Usa el control remoto para enviar gestos y teclado al celular o PC conectado.</string>
+
+    <!-- Manual IP Dialog -->
+    <string name="manual_dialog_title">Conectar por IP local</string>
+    <string name="manual_dialog_ip_label">Dirección IPv4</string>
+    <string name="manual_dialog_port_label">Puerto</string>
+    <string name="manual_dialog_name_label">Nombre (opcional)</string>
+    <string name="manual_dialog_error">Ingresa una dirección IP y puerto válidos.</string>
+
+    <!-- Remote Control -->
+    <string name="remote_title">Control remoto interactivo</string>
+    <string name="remote_subtitle_connected">Enviando comandos a %1$s</string>
+    <string name="remote_subtitle_preview">Modo vista previa local · Conecta un equipo para enviar por LAN</string>
+    <string name="remote_tab_trackpad">Trackpad</string>
+    <string name="remote_tab_dpad">D-Pad TV</string>
+    <string name="remote_touchpad_hint">Desliza para mover · Toca para clic · Mantén para clic derecho</string>
+    <string name="remote_scroll_label">SCROLL</string>
+    <string name="remote_keyboard_title">Teclado remoto</string>
+    <string name="remote_keyboard_placeholder">Escribe texto para enviar...</string>
+    <string name="remote_shortcuts_label">Teclas rápidas</string>
+    <string name="remote_media_title">Multimedia y volumen</string>
+    <string name="remote_log_title">Actividad reciente</string>
+    <string name="remote_log_empty">Aún no hay comandos enviados ni recibidos.</string>
+    <string name="remote_back">Atrás</string>
+    <string name="remote_home">Inicio</string>
+    <string name="remote_recents">Menú</string>
+    <string name="remote_right_click">Clic der.</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Configuración</string>
+    <string name="settings_section_performance">Rendimiento y batería</string>
+    <string name="settings_battery_saver">Ahorro de batería</string>
+    <string name="settings_battery_saver_desc_on">Limitado a 30 fps / 4 Mbps para menor consumo</string>
+    <string name="settings_battery_saver_desc_off">Máxima fluidez: 60 fps / 10 Mbps</string>
+    <string name="settings_section_audio">Audio y sincronización</string>
+    <string name="settings_audio_title">Transmisión de audio</string>
+    <string name="settings_audio_desc">Desactiva para reducir latencia</string>
+    <string name="settings_audio_offset">Compensación de audio</string>
+    <string name="settings_section_remote">Control remoto</string>
+    <string name="settings_sensitivity">Sensibilidad del trackpad</string>
+    <string name="settings_haptics">Vibración háptica</string>
+    <string name="settings_haptics_desc">Respuesta táctil al pulsar botones y gestos</string>
+    <string name="settings_cursor_overlay">Mostrar cursor recibido</string>
+    <string name="settings_cursor_overlay_desc">Visualiza toques y puntero remoto dentro de la app</string>
+    <string name="settings_section_appearance">Apariencia y red</string>
+    <string name="settings_dark_theme">Tema oscuro</string>
+    <string name="settings_dark_theme_desc">Interfaz Obsidian Studio optimizada para TV</string>
+    <string name="settings_global_control_title">Control global del sistema</string>
+    <string name="settings_global_control_desc_on">Permite inyectar toques, scroll y teclado fuera de la app mediante Accesibilidad</string>
+    <string name="settings_global_control_desc_off">Solo funciona dentro de la app mientras el servicio esté desactivado</string>
+    <string name="settings_open_accessibility">Abrir Accesibilidad</string>
+    <string name="settings_accessibility_active">Servicio activo</string>
+    <string name="settings_accessibility_inactive">Permiso requerido</string>
+    <string name="settings_privacy_note">El servicio de Accesibilidad se utiliza únicamente para ejecutar gestos, navegación y texto recibidos por tu red local Wi-Fi. Esta configuración excluye la app del programa para creadores de Google Play.</string>
+    <string name="accessibility_service_description">Permite que ScreenCast ejecute gestos táctiles, desplazamientos, botones de navegación y entrada de texto enviados desde la Smart TV u otro equipo conectado en la misma red local.</string>
+
+    <!-- Xiaomi Smart Hub & HyperOS Island -->
+    <string name="smart_hub_service_label">ScreenCast (Smart Hub)</string>
+    <string name="settings_section_xiaomi">Xiaomi HyperOS y Smart Hub</string>
+    <string name="settings_hyperos_island_title">Isla dinámica (HyperOS)</string>
+    <string name="settings_hyperos_island_desc">Publica la cápsula en vivo (miui.focus.param), MediaSession y Live Updates con controles rápidos</string>
+    <string name="settings_island_preview_title">Vista previa de cápsula en la app</string>
+    <string name="settings_island_preview_desc">Muestra una cápsula interactiva tipo HyperIsland en la parte superior</string>
+    <string name="settings_test_island">Probar Isla</string>
+    <string name="settings_notif_settings">Permisos de Isla</string>
+    <string name="settings_smart_hub_title">Controles en Smart Hub</string>
+    <string name="settings_smart_hub_desc">Añade los mosaicos de Sesión, ECO, Audio, Control y Cast OS desde el Centro de control de HyperOS</string>
+</resources>
